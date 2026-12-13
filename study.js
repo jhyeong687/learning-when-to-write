@@ -44,10 +44,10 @@ function atWrite(seconds){
    cell.className='d '+(n>0?'pos':n<0?'neg':'');
    cell.title='W['+rows[i]+', '+cols[j]+'] = '+Number(n.toPrecision(6))
  });
- $('#value').textContent='W · '+tr('step ','스텝 ')+o.step+' / 327   ·   '+o.W.flat().filter(Boolean).length+tr(' nonzero','개 비영 계수');
+ $('#value').textContent='W · '+tr('step ','스텝 ')+o.step+' / 327   ·   '+o.W.flat().filter(Boolean).length+tr(' nonzero','개 계수 사용');
 }
 atWrite(0);
-let players=[];
+
 each('.playergroup',group=>{
  const el=s=>group.querySelector(s),videos=[...group.querySelectorAll('video')],clock=videos.at(-1);
  const range=el('.scrub'),toggle=el('.toggle'),speed=el('.speed'),wrap=el('.mediawrap');
@@ -62,7 +62,7 @@ each('.playergroup',group=>{
  }
  function seek(t){
   const time=Math.max(0,Math.min(stop,t));
-  videos.forEach(v=>{const pos=Math.min(time,Number.isFinite(v.duration)?v.duration:stop);if(v.readyState)v.currentTime=pos;else v.dataset.pending=pos;});
+  videos.forEach(v=>{const pos=Math.min(time,Number.isFinite(v.duration)?v.duration:stop);if(v.readyState){delete v.dataset.pending;v.currentTime=pos}else v.dataset.pending=pos;});
   display(time)
  }
  function state(play){
@@ -72,14 +72,30 @@ each('.playergroup',group=>{
  function pause(){
    generation++;state(false);cancelAnimationFrame(frameID);videos.forEach(v=>v.pause())
  }
+ // Do not advance one film while its companion is waiting for the same frame.
+ function commonStart(id){
+   if(!run||id!==generation)return;
+   const active=videos.filter(v=>v===clock || !v.duration || clock.currentTime<v.duration);
+   if(active.some(v=>v.error)){noAuto=true;pause();return}
+   if(active.some(v=>v.readyState<3 || v.seeking || v.dataset.pending!==undefined)){
+     frameID=requestAnimationFrame(()=>commonStart(id));return
+   }
+   active.forEach(v=>{v.playbackRate=rate});
+   Promise.all(active.map(v=>v.play())).catch(()=>{
+     if(id===generation){noAuto=true;pause()}
+   });
+   frameID=requestAnimationFrame(loop)
+ }
  function loop(){
    if(!run)return;
    const s=clock.currentTime;
-   videos.forEach(v=>{
-    if(v===clock||!v.readyState||s>=v.duration)return;
-    if(Math.abs(v.currentTime-s)>.095&&!v.seeking)v.currentTime=s;
-    if(v.paused&&!v.ended)v.play().catch(()=>{});
-   });
+   const live=videos.filter(v=>v===clock||s<v.duration);
+   if(!clock.ended && live.length>1 && live.some(v=>Math.abs(v.currentTime-s)>.095||v.readyState<2)){
+     const id=++generation;
+     live.forEach(v=>v.pause());
+     seek(Math.min(...live.map(v=>v.currentTime)));
+     frameID=requestAnimationFrame(()=>commonStart(id));return
+   }
    display(s);
    frameID=requestAnimationFrame(loop)
  }
@@ -88,14 +104,13 @@ each('.playergroup',group=>{
    if(clock.currentTime>=stop-.02||clock.ended)seek(0);
    const id=++generation;
    state(true);
-   videos.forEach(v=>{v.playbackRate=rate});
-   Promise.all(videos.map(v=>v!==clock&&clock.currentTime>=v.duration?Promise.resolve():v.play())).then(()=>{
-    if(generation===id)loop()
-   }).catch(()=>{if(id===generation){pause();noAuto=true}})
+   videos.forEach(v=>{v.preload='auto'});
+   if(videos.length===1){clock.playbackRate=rate;clock.play().catch(()=>{if(id===generation){pause();noAuto=true}});frameID=requestAnimationFrame(loop)}
+   else commonStart(id)
  }
  function change(){manual=true;run?pause():play()}
  videos.forEach(v=>{
-   v.addEventListener('loadedmetadata',()=>{if(v.dataset.pending!==undefined){v.currentTime=Math.min(+v.dataset.pending,v.duration);delete v.dataset.pending}});
+   v.addEventListener('loadedmetadata',()=>{if(v.dataset.pending!==undefined){const t=Math.min(+v.dataset.pending,v.duration);delete v.dataset.pending;if(Math.abs(v.currentTime-t)>.001)v.currentTime=t}});
    v.addEventListener('click',change)
  });
  clock.addEventListener('ended',()=>{pause();display(stop);manual=true});
@@ -120,7 +135,7 @@ each('.playergroup',group=>{
  io.observe(group)
  }
  document.addEventListener('visibilitychange',update);
- players.push({pause,seek})
+
 });
 function switcher(id,render){
  const btns=[...document.querySelectorAll(id+' button')];
