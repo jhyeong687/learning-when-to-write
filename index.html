@@ -6,14 +6,14 @@
 <meta name="description" content="One demonstration writes a local assembly controller. We study what it takes to recover from a misplaced part, and when to intervene on a flexible cable."><meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Learning When to Write"><meta property="og:description" content="One demonstration writes a local assembly controller. We study what it takes to recover from a misplaced part, and when to intervene on a flexible cable."><meta property="og:image" content="https://jhyeong687.github.io/learning-when-to-write/media/og.jpg"><meta property="og:type" content="article">
 <link rel="alternate" hreflang="ko" href="https://jhyeong687.github.io/learning-when-to-write/ko.html"><link rel="alternate" hreflang="en" href="https://jhyeong687.github.io/learning-when-to-write/">
-<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css?v=3">
 <link rel="preload" href="assets/serif.woff2" as="font" type="font/woff2" crossorigin>
-<script defer src="records.js"></script><script defer src="study.js?v=2"></script>
+<script defer src="records.js"></script><script defer src="study.js?v=3"></script>
 </head><body>
 <a class="skip" href="#method">Skip to the study</a>
 <nav aria-label="Contents">
-<a class="home" href="#top"><img src="assets/mark.svg" width="29" height="29" alt=""><span>Research note</span></a>
-<div class="navlinks"><a href="#method">Method</a><a href="#assembly">Assembly</a><a href="#cable">Cable</a><a href="#protocol">Protocol</a></div>
+<a class="home" href="#top"><img src="assets/mark.svg" width="29" height="29" alt=""><span>Research project</span></a>
+<a class="journal-nav" href="notebook.html"><svg class="ic" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="2" width="14" height="16" rx="1.5"/><path d="M7 2v16m3-11h4m-4 3h3"/></svg>Notebook</a><div class="navlinks"><a href="#method">Method</a><a href="#assembly">Assembly</a><a href="#cable">Cable</a><a href="#protocol">Protocol</a></div>
 <a class="locale" hreflang="ko" href="ko.html">한국어 <svg aria-hidden="true" class="ic ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 </nav>
 <main id="top">
@@ -42,13 +42,19 @@
 <p>After one successful assembly, can a robot recover from a mistake it never encountered?</p>
 <p>We recorded one simulated assembly and wrote a small controller as the task unfolded. Adding a contact check and a search routine raised success from 7 to 37 trials out of 40 under a 4 mm error. Explicit rules produced the same actions. For cable routing, we want to know how early a controller can tell which recovery will work.</p>
 </div>
+<aside class="notebook-intro measure">
+<a href="notebook.html">
+<span class="nb-meta">Research notebook &nbsp; · &nbsp; 12–13 DEC 2026</span>
+<span class="nb-title">The second part on the line <span aria-hidden="true">→</span></span>
+<span class="nb-tease">How the cost of another agent call became a question about recovery, and why 37 successes in 40 trials led me to cables.</span>
+</a></aside>
 <section id="method"><header class="measure"><div class="index">01 &nbsp; / &nbsp; Method</div><h2>From one demonstration to a controller</h2></header>
 <div class="measure copy">
 <p>Five commands call expert routines for the shaft, the bearing and the vise. At each change of phase, we use the current command, object positions and tool pose to write an action matrix and a test for when to advance.</p>
 <p>The phase labels and targets come from the simulator’s expert routines. We chose the coordinate frames and control rules by hand. Once written, the policy runs at 20 Hz from state observations without reading the demonstration again.</p></div>
 <figure class="pipeline"><picture><source media="(max-width:650px)" srcset="assets/assembly-en-narrow.svg"><img src="assets/assembly-en.svg" alt="Assembly pipeline. Dots mark writes along the recorded tool height trace. Each phase has its own 7 × 15 action matrix." width="1060" height="226"></picture>
   <figcaption><span>Assembly pipeline. Dots mark writes along the recorded tool height trace. Each phase has its own 7 × 15 action matrix.</span><a download href="assets/assembly-en.svg">SVG <svg aria-hidden="true" class="ic dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></figcaption></figure>
-<div class="playergroup demo" data-rate="1" data-stop="16.4" data-start="0">
+<div id="demonstration" class="playergroup demo" data-rate="1" data-stop="16.4" data-start="0">
 <div class="mediawrap">
 <div class="demo-row">
 <div class="demovid"><video playsinline muted disablepictureinpicture preload="metadata" aria-label="One expert demonstration of the full assembly" poster="media/demo.jpg" src="media/demo.mp4"></video></div>
@@ -129,6 +135,6 @@
 <li><a  href="https://arxiv.org/abs/2610.13516">RESCUE <svg aria-hidden="true" class="ic ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · <a  href="https://arxiv.org/abs/2609.31048">Kintsugi-VLA <svg aria-hidden="true" class="ic ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · <a  href="https://arxiv.org/abs/2612.07122">AP-SysID <svg aria-hidden="true" class="ic ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · <a  href="https://arxiv.org/abs/2410.02355">AlphaEdit <svg aria-hidden="true" class="ic ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
 <li><a  href="https://sites.google.com/view/cablerouting">Multi-Stage Cable Routing <svg aria-hidden="true" class="ic ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> · <a  href="https://arxiv.org/abs/2607.04616">SILO <svg aria-hidden="true" class="ic ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
 </ul><p class="note">All footage comes from MuJoCo. The cable setup is a modified subtask of EBiM. No physical robot trials or production cost measurements are reported.</p>
-<div class="fin"><a  href="https://jhyeong687.github.io/">Lee Jin Hyeong <svg aria-hidden="true" class="ic ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#top">Back to top ↑</a></div></div></footer>
+<div class="journal-end"><a href="notebook.html#resume">Where the notebook leaves off →</a></div><div class="fin"><a  href="https://jhyeong687.github.io/">Lee Jin Hyeong <svg aria-hidden="true" class="ic ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#top">Back to top ↑</a></div></div></footer>
 </main>
 </body></html>

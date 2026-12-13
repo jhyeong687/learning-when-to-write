@@ -4,6 +4,12 @@
 
 Can a controller written during a single expert demonstration recover from errors the demonstration never encountered? This repository hosts an ongoing simulation study of rigid assembly and a proposed cable-routing experiment. The page contains original MuJoCo recordings, two method diagrams and interactive views of the measurements. It reports no hardware trials.
 
+## Research notebook
+
+[The second part on the line](https://jhyeong687.github.io/learning-when-to-write/notebook.html) · [두 번째 부품을 집는 시간](https://jhyeong687.github.io/learning-when-to-write/notebook-ko.html)
+
+The notebook follows the project from a repeated grasp to the decision to test flexible cables. It connects the original motivation, the assumptions we changed, and the next experiment. The December 12–13 entries are also available as [English Markdown](notebook.md) and [Korean Markdown](notebook-ko.md).
+
 ## Assembly
 
 We used [PLUMB-Bench task 151](https://github.com/Physical-Super-Intelligence/PLUMB_Bench/tree/da0f152da1b1da321adb6c48c5244ac048b2b662), Franka Panda and MuJoCo 3.5.0. Five high-level commands invoked the simulator’s expert routines. A hand-specified writer recorded 30 phases across 327 steps. The expert supplied phase labels and internal targets. Visual perception and autonomous discovery of the phase structure were outside this experiment.
@@ -41,6 +47,8 @@ This section describes planned work. Each trial will require the arm to place a 
 
 | File | Contents |
 | --- | --- |
+| [inputs.csv](data/inputs.csv) | Earlier 20-layout comparison, six input settings. Separate from the later 40-layout recovery study. |
+| [score-example.csv](data/score-example.csv) | Diagnostic linear score on simulated displacements, without action-success labels |
 | [weights.json](data/weights.json) | 30 recorded 7 × 15 action matrices. The nonzero field counts all entries written across the policy matrices at each checkpoint. |
 | [assembly.csv](data/assembly.csv) | 400 assembly runs, 40 seeds × 2 biases × 5 controllers. The guard adds an inspection, lag uses height and motion, axial uses vertical force, wrench uses force and torque. |
 | [equivalence.csv](data/equivalence.csv) | 80 comparisons with explicit rules |

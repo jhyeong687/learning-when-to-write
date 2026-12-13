@@ -4,7 +4,7 @@ const tr=(en,kr)=>ko?kr:en;
 const $=s=>document.querySelector(s);
 const each=(s,f)=>document.querySelectorAll(s).forEach(f);
 const pct=(el)=>el.style.setProperty('--progress',100*(+el.value-el.min)/(el.max-el.min)+'%');
-$('.locale').addEventListener('click',e=>{e.currentTarget.hash=location.hash});
+$('.locale').addEventListener('click',e=>{e.currentTarget.hash=location.hash;e.currentTarget.search=location.search});
 const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const stages={
  'pick-high':['Approach','접근'],'pick-low':['Lower gripper','하강'],close:['Grasp','잡기'],lift:['Lift','들기'],cross:['Transfer','이동'],hover:['Hover','위치 잡기'],align:['Align','정렬'],descend:['Lower part','내리기'],seat:['Seat','끼우기'],settle:['Settle','안정화'],release:['Release','놓기'],clear:['Clear','비우기'],retreat:['Retreat','후퇴'],traverse:['Move across','이동'],steady:['Steady','정지'],'above-vise':['Above vise','바이스 위'], 'approach-vise':['Approach','접근'],push:['Close','닫기']};
@@ -128,7 +128,11 @@ each('.playergroup',group=>{
  }
  fs.addEventListener('click',expand);
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&wrap.classList.contains('enlarged'))expand()});
- const start=+group.dataset.start;seek(reduced?0:start);
+ const deepLink=Number(new URLSearchParams(location.search).get('write'));
+ if(isDemo&&Number.isInteger(deepLink)&&deepLink>=1&&deepLink<=study.writes.length){
+   manual=true;
+   seek((study.writes[deepLink-1].step+0.01)/20);
+ }else seek(reduced?0:+group.dataset.start);
  function update(){if(!inside||document.hidden){pause()}else if(!reduced&&!manual&&!noAuto)play()}
  if('IntersectionObserver' in window){
  const io=new IntersectionObserver(entries=>{inside=entries[0].isIntersecting&&entries[0].intersectionRatio>=.25;update()},{threshold:[0,.25]});
