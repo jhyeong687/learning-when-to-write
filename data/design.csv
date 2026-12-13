@@ -1,0 +1,273 @@
+split,pair_id,board_seed,shape_seed,noise_seed,bend,point,target_dx_mm,target_dy_mm,target_lift_mm,mu_A,mu_B,order
+synthesis,10000,1729,10000,110000,small,30,43.117,37.208,89.859,1.2,4.0,
+synthesis,10001,1729,10001,110001,small,33,-34.252,-6.322,71.844,1.6,3.2,
+synthesis,10002,1729,10002,110002,large,33,-107.295,7.686,90.651,1.2,4.0,
+synthesis,10003,1729,10003,110003,large,33,-141.133,-6.296,72.362,1.6,3.2,
+synthesis,10004,1729,10004,110004,small,30,-44.267,26.19,91.784,1.2,4.0,
+synthesis,10005,1729,10005,110005,small,33,52.002,-32.581,75.63,1.6,3.2,
+synthesis,10006,1729,10006,110006,large,33,-96.674,14.479,107.624,1.2,4.0,
+synthesis,10007,1729,10007,110007,large,36,97.958,-28.331,56.144,1.6,3.2,
+development,20000,1729,20000,120000,small,33,37.48,38.402,91.756,1.2,4.0,
+development,20001,1729,20001,120001,small,33,32.824,5.237,49.591,1.6,3.2,
+development,20002,1729,20002,120002,large,33,101.834,-32.563,87.913,1.2,4.0,
+development,20003,1729,20003,120003,large,33,-132.569,-22.171,55.357,1.6,3.2,
+development,20004,1729,20004,120004,small,36,-55.271,-19.111,86.686,1.2,4.0,
+development,20005,1729,20005,120005,small,30,49.732,-4.63,92.287,1.6,3.2,
+development,20006,1729,20006,120006,large,33,-132.91,-29.652,81.933,1.2,4.0,
+development,20007,1729,20007,120007,large,36,-149.414,15.116,94.774,1.6,3.2,
+development,20008,1729,20008,120008,small,30,39.966,3.173,103.699,1.2,4.0,
+development,20009,1729,20009,120009,small,30,30.121,-10.695,90.929,1.6,3.2,
+development,20010,1729,20010,120010,large,33,126.667,-33.603,46.136,1.2,4.0,
+development,20011,1729,20011,120011,large,36,82.642,4.88,59.328,1.6,3.2,
+development,20012,1729,20012,120012,small,36,28.544,7.207,65.776,1.2,4.0,
+development,20013,1729,20013,120013,small,33,-46.878,-30.038,72.155,1.6,3.2,
+development,20014,1729,20014,120014,large,36,132.049,-27.44,73.692,1.2,4.0,
+development,20015,1729,20015,120015,large,33,-103.562,31.605,49.061,1.6,3.2,
+development,20016,1729,20016,120016,small,33,-42.535,-18.623,67.626,1.2,4.0,
+development,20017,1729,20017,120017,small,33,-40.732,-24.227,66.872,1.6,3.2,
+development,20018,1729,20018,120018,large,36,-137.917,37.781,87.017,1.2,4.0,
+development,20019,1729,20019,120019,large,33,-99.178,3.224,76.621,1.6,3.2,
+development,20020,1729,20020,120020,small,36,37.828,34.021,78.496,1.2,4.0,
+development,20021,1729,20021,120021,small,30,29.892,-19.087,57.442,1.6,3.2,
+development,20022,1729,20022,120022,large,33,96.085,36.155,57.263,1.2,4.0,
+development,20023,1729,20023,120023,large,33,81.058,23.997,50.335,1.6,3.2,
+calibration,30000,1729,30000,130000,small,30,28.032,-32.02,46.108,1.2,4.0,
+calibration,30001,1729,30001,130001,small,36,52.816,-12.207,75.674,1.6,3.2,
+calibration,30002,1729,30002,130002,large,33,81.869,-22.426,72.32,1.2,4.0,
+calibration,30003,1729,30003,130003,large,30,90.458,16.687,63.274,1.6,3.2,
+calibration,30004,1729,30004,130004,small,36,34.981,32.784,102.008,1.2,4.0,
+calibration,30005,1729,30005,130005,small,30,46.35,-2.022,57.792,1.6,3.2,
+calibration,30006,1729,30006,130006,large,36,-130.427,5.125,68.665,1.2,4.0,
+calibration,30007,1729,30007,130007,large,36,82.281,22.055,73.985,1.6,3.2,
+calibration,30008,1729,30008,130008,small,36,-20.499,30.168,65.719,1.2,4.0,
+calibration,30009,1729,30009,130009,small,33,-45.089,29.829,91.764,1.6,3.2,
+calibration,30010,1729,30010,130010,large,30,110.629,33.457,103.964,1.2,4.0,
+calibration,30011,1729,30011,130011,large,33,101.524,-23.111,88.155,1.6,3.2,
+calibration,30012,1729,30012,130012,small,36,-28.562,-23.151,74.722,1.2,4.0,
+calibration,30013,1729,30013,130013,small,30,44.688,20.057,93.014,1.6,3.2,
+calibration,30014,1729,30014,130014,large,30,133.457,1.777,71.268,1.2,4.0,
+calibration,30015,1729,30015,130015,large,30,-106.044,-21.519,96.725,1.6,3.2,
+primary,40000,1729,40000,140000,small,30,-45.029,-17.616,65.497,1.2,4.0,WriteNow Rule RuleCF Distill WriteTimed Replay
+primary,40001,1729,40001,140001,small,36,-54.885,34.328,98.438,1.6,3.2,WriteTimed RuleCF Replay Distill WriteNow Rule
+primary,40002,1729,40002,140002,large,36,137.141,5.066,84.089,1.2,4.0,Rule Distill Replay WriteTimed WriteNow RuleCF
+primary,40003,1729,40003,140003,large,33,143.282,-31.386,61.532,1.6,3.2,WriteTimed RuleCF WriteNow Distill Replay Rule
+primary,40004,1729,40004,140004,small,30,-53.208,-18.282,69.492,1.2,4.0,WriteTimed Replay WriteNow RuleCF Rule Distill
+primary,40005,1729,40005,140005,small,36,46.641,32.513,101.138,1.6,3.2,WriteTimed RuleCF WriteNow Distill Rule Replay
+primary,40006,1729,40006,140006,large,30,-136.207,-14.595,95.826,1.2,4.0,Rule RuleCF Distill WriteNow WriteTimed Replay
+primary,40007,1729,40007,140007,large,33,-83.682,-22.223,97.032,1.6,3.2,Rule Replay WriteNow Distill RuleCF WriteTimed
+primary,40008,1729,40008,140008,small,30,-45.776,23.664,84.027,1.2,4.0,Distill Replay WriteTimed Rule WriteNow RuleCF
+primary,40009,1729,40009,140009,small,30,-51.716,-8.979,101.456,1.6,3.2,Rule Replay Distill RuleCF WriteTimed WriteNow
+primary,40010,1729,40010,140010,large,33,83.332,-10.832,80.264,1.2,4.0,WriteTimed WriteNow RuleCF Rule Distill Replay
+primary,40011,1729,40011,140011,large,36,125.69,14.264,69.399,1.6,3.2,WriteNow RuleCF Rule Distill Replay WriteTimed
+primary,40012,1729,40012,140012,small,33,46.539,30.796,53.636,1.2,4.0,Rule RuleCF Replay Distill WriteTimed WriteNow
+primary,40013,1729,40013,140013,small,33,-39.561,17.364,45.692,1.6,3.2,Replay WriteNow WriteTimed Distill Rule RuleCF
+primary,40014,1729,40014,140014,large,30,138.094,-37.69,64.243,1.2,4.0,WriteTimed Replay RuleCF WriteNow Rule Distill
+primary,40015,1729,40015,140015,large,30,127.095,24.589,62.872,1.6,3.2,WriteNow Distill Replay Rule WriteTimed RuleCF
+primary,40016,1729,40016,140016,small,33,-23.426,-28.752,91.082,1.2,4.0,Rule WriteNow RuleCF Replay Distill WriteTimed
+primary,40017,1729,40017,140017,small,30,-34.192,-30.83,96.816,1.6,3.2,WriteTimed Distill WriteNow Rule Replay RuleCF
+primary,40018,1729,40018,140018,large,33,-88.019,-13.444,61.009,1.2,4.0,WriteNow Distill Rule WriteTimed RuleCF Replay
+primary,40019,1729,40019,140019,large,36,-115.302,12.865,67.576,1.6,3.2,WriteTimed Replay Distill RuleCF Rule WriteNow
+primary,40020,1729,40020,140020,small,36,27.174,-39.565,58.659,1.2,4.0,Distill Rule RuleCF WriteTimed WriteNow Replay
+primary,40021,1729,40021,140021,small,33,-50.388,39.508,64.447,1.6,3.2,Rule Replay WriteTimed RuleCF Distill WriteNow
+primary,40022,1729,40022,140022,large,33,-138.796,4.786,65.353,1.2,4.0,WriteNow Distill Rule Replay RuleCF WriteTimed
+primary,40023,1729,40023,140023,large,33,149.369,-16.399,75.3,1.6,3.2,Rule RuleCF Replay Distill WriteNow WriteTimed
+primary,40024,1729,40024,140024,small,33,55.709,9.834,108.32,1.2,4.0,WriteTimed WriteNow RuleCF Distill Rule Replay
+primary,40025,1729,40025,140025,small,36,-37.356,-14.459,62.399,1.6,3.2,WriteTimed Rule Distill Replay RuleCF WriteNow
+primary,40026,1729,40026,140026,large,33,121.222,15.46,107.106,1.2,4.0,Rule WriteTimed RuleCF Distill Replay WriteNow
+primary,40027,1729,40027,140027,large,30,112.055,17.43,86.762,1.6,3.2,Rule RuleCF Replay WriteNow Distill WriteTimed
+primary,40028,1729,40028,140028,small,33,51.43,6.166,95.126,1.2,4.0,WriteTimed Distill Replay WriteNow Rule RuleCF
+primary,40029,1729,40029,140029,small,30,-54.865,-28.244,101.903,1.6,3.2,RuleCF Replay WriteNow Rule Distill WriteTimed
+primary,40030,1729,40030,140030,large,33,141.61,-34.556,46.847,1.2,4.0,WriteTimed Replay Rule RuleCF Distill WriteNow
+primary,40031,1729,40031,140031,large,30,-115.57,38.247,45.321,1.6,3.2,WriteTimed Rule Replay RuleCF Distill WriteNow
+primary,40032,1729,40032,140032,small,33,-43.994,-0.543,56.565,1.2,4.0,WriteTimed Distill RuleCF Rule WriteNow Replay
+primary,40033,1729,40033,140033,small,36,49.773,35.226,60.785,1.6,3.2,Replay Distill WriteNow RuleCF WriteTimed Rule
+primary,40034,1729,40034,140034,large,33,-123.799,-16.251,85.725,1.2,4.0,WriteNow WriteTimed Distill Replay RuleCF Rule
+primary,40035,1729,40035,140035,large,36,81.378,15.876,69.344,1.6,3.2,Rule Replay WriteNow WriteTimed RuleCF Distill
+primary,40036,1729,40036,140036,small,33,-57.023,-13.571,98.376,1.2,4.0,Rule Replay RuleCF WriteTimed Distill WriteNow
+primary,40037,1729,40037,140037,small,36,-48.582,-7.32,58.168,1.6,3.2,Rule Replay RuleCF Distill WriteTimed WriteNow
+primary,40038,1729,40038,140038,large,36,117.845,-0.664,46.685,1.2,4.0,WriteTimed WriteNow Distill RuleCF Rule Replay
+primary,40039,1729,40039,140039,large,30,133.548,22.122,57.107,1.6,3.2,Distill Replay WriteTimed RuleCF WriteNow Rule
+primary,40040,1729,40040,140040,small,33,20.541,21.15,60.842,1.2,4.0,WriteNow Distill RuleCF Rule WriteTimed Replay
+primary,40041,1729,40041,140041,small,33,-47.632,15.156,107.017,1.6,3.2,Rule Distill Replay WriteTimed WriteNow RuleCF
+primary,40042,1729,40042,140042,large,33,-108.884,-33.225,91.016,1.2,4.0,Rule Replay WriteTimed Distill WriteNow RuleCF
+primary,40043,1729,40043,140043,large,30,95.114,17.229,62.228,1.6,3.2,RuleCF Distill WriteTimed WriteNow Rule Replay
+primary,40044,1729,40044,140044,small,30,-33.063,32.449,81.224,1.2,4.0,WriteNow Rule Distill RuleCF Replay WriteTimed
+primary,40045,1729,40045,140045,small,33,-48.037,-38.891,85.143,1.6,3.2,WriteTimed RuleCF WriteNow Rule Distill Replay
+primary,40046,1729,40046,140046,large,33,87.202,-11.9,81.29,1.2,4.0,WriteNow Distill WriteTimed Replay RuleCF Rule
+primary,40047,1729,40047,140047,large,33,103.08,-15.08,69.39,1.6,3.2,RuleCF Replay WriteTimed Distill Rule WriteNow
+primary,40048,1729,40048,140048,small,30,-55.391,27.023,73.929,1.2,4.0,WriteNow Distill RuleCF Replay Rule WriteTimed
+primary,40049,1729,40049,140049,small,36,-55.816,20.539,97.395,1.6,3.2,Rule Replay RuleCF WriteTimed Distill WriteNow
+primary,40050,1729,40050,140050,large,30,-138.084,24.765,105.732,1.2,4.0,Replay WriteTimed WriteNow Rule Distill RuleCF
+primary,40051,1729,40051,140051,large,33,-141.607,12.393,56.834,1.6,3.2,WriteNow RuleCF Replay Rule Distill WriteTimed
+primary,40052,1729,40052,140052,small,33,45.417,-2.068,83.485,1.2,4.0,Rule Replay Distill RuleCF WriteNow WriteTimed
+primary,40053,1729,40053,140053,small,33,37.019,-16.053,46.983,1.6,3.2,RuleCF Rule WriteTimed Replay Distill WriteNow
+primary,40054,1729,40054,140054,large,36,96.343,36.422,79.357,1.2,4.0,Rule WriteNow WriteTimed RuleCF Distill Replay
+primary,40055,1729,40055,140055,large,33,-94.215,16.562,51.815,1.6,3.2,WriteNow WriteTimed RuleCF Replay Rule Distill
+primary,40056,1729,40056,140056,small,36,55.901,-31.064,70.578,1.2,4.0,Replay Distill Rule WriteNow WriteTimed RuleCF
+primary,40057,1729,40057,140057,small,33,24.558,15.609,51.435,1.6,3.2,WriteTimed RuleCF Rule Replay Distill WriteNow
+primary,40058,1729,40058,140058,large,30,-120.06,-37.724,86.529,1.2,4.0,Replay Rule RuleCF WriteTimed Distill WriteNow
+primary,40059,1729,40059,140059,large,33,-88.138,-16.987,46.269,1.6,3.2,RuleCF Replay Rule WriteTimed Distill WriteNow
+primary,40060,1729,40060,140060,small,33,-59.75,3.212,108.407,1.2,4.0,WriteTimed WriteNow RuleCF Distill Replay Rule
+primary,40061,1729,40061,140061,small,30,59.8,4.855,108.639,1.6,3.2,Replay Distill Rule RuleCF WriteTimed WriteNow
+primary,40062,1729,40062,140062,large,30,-118.732,-8.767,64.823,1.2,4.0,WriteTimed Rule Replay WriteNow Distill RuleCF
+primary,40063,1729,40063,140063,large,33,125.999,-16.12,77.446,1.6,3.2,WriteTimed Distill Replay Rule RuleCF WriteNow
+primary,40064,1729,40064,140064,small,30,-57.519,38.009,75.884,1.2,4.0,WriteTimed RuleCF WriteNow Distill Replay Rule
+primary,40065,1729,40065,140065,small,30,30.787,5.225,79.093,1.6,3.2,RuleCF Replay Distill WriteNow WriteTimed Rule
+primary,40066,1729,40066,140066,large,33,-94.068,-33.069,91.555,1.2,4.0,WriteTimed Replay WriteNow RuleCF Distill Rule
+primary,40067,1729,40067,140067,large,36,109.295,29.885,45.165,1.6,3.2,Rule Replay WriteNow WriteTimed Distill RuleCF
+primary,40068,1729,40068,140068,small,30,-22.736,-31.539,69.707,1.2,4.0,WriteTimed Rule WriteNow RuleCF Distill Replay
+primary,40069,1729,40069,140069,small,36,32.609,16.254,56.046,1.6,3.2,Rule WriteTimed Replay Distill WriteNow RuleCF
+primary,40070,1729,40070,140070,large,36,101.424,0.496,69.749,1.2,4.0,WriteNow WriteTimed RuleCF Rule Distill Replay
+primary,40071,1729,40071,140071,large,30,-120.798,21.466,84.031,1.6,3.2,WriteNow Distill Replay Rule RuleCF WriteTimed
+primary,40072,1729,40072,140072,small,36,46.724,29.629,108.874,1.2,4.0,Replay Rule WriteNow Distill RuleCF WriteTimed
+primary,40073,1729,40073,140073,small,36,52.288,1.698,81.71,1.6,3.2,Distill WriteNow Replay RuleCF WriteTimed Rule
+primary,40074,1729,40074,140074,large,33,120.806,-2.88,74.642,1.2,4.0,Replay WriteNow WriteTimed RuleCF Rule Distill
+primary,40075,1729,40075,140075,large,36,-108.62,6.248,99.447,1.6,3.2,Replay Distill WriteTimed WriteNow RuleCF Rule
+primary,40076,1729,40076,140076,small,33,-32.377,3.991,104.614,1.2,4.0,WriteNow Distill Rule RuleCF Replay WriteTimed
+primary,40077,1729,40077,140077,small,30,41.689,4.764,72.814,1.6,3.2,WriteNow Replay Rule WriteTimed Distill RuleCF
+primary,40078,1729,40078,140078,large,30,-117.134,-30.675,100.626,1.2,4.0,Distill WriteNow WriteTimed Rule RuleCF Replay
+primary,40079,1729,40079,140079,large,36,-102.089,28.462,92.548,1.6,3.2,Replay WriteNow Rule WriteTimed Distill RuleCF
+primary,40080,1729,40080,140080,small,33,-58.266,-12.994,60.586,1.2,4.0,WriteTimed RuleCF WriteNow Rule Replay Distill
+primary,40081,1729,40081,140081,small,36,-22.695,-15.283,88.167,1.6,3.2,Replay Rule WriteTimed WriteNow RuleCF Distill
+primary,40082,1729,40082,140082,large,33,116.039,14.392,86.153,1.2,4.0,Rule WriteNow RuleCF WriteTimed Distill Replay
+primary,40083,1729,40083,140083,large,30,115.284,20.883,108.061,1.6,3.2,Distill Rule Replay WriteNow RuleCF WriteTimed
+primary,40084,1729,40084,140084,small,33,-39.655,-14.385,52.007,1.2,4.0,RuleCF WriteTimed Distill Rule WriteNow Replay
+primary,40085,1729,40085,140085,small,36,40.334,-10.641,47.238,1.6,3.2,Distill Replay Rule WriteTimed RuleCF WriteNow
+primary,40086,1729,40086,140086,large,30,-149.895,-0.042,50.086,1.2,4.0,WriteNow Distill Rule RuleCF WriteTimed Replay
+primary,40087,1729,40087,140087,large,33,-134.758,-22.095,106.561,1.6,3.2,Distill RuleCF WriteTimed Replay Rule WriteNow
+primary,40088,1729,40088,140088,small,30,-52.454,37.783,96.461,1.2,4.0,Replay Rule WriteTimed Distill WriteNow RuleCF
+primary,40089,1729,40089,140089,small,30,28.996,13.949,48.363,1.6,3.2,Distill RuleCF WriteTimed WriteNow Replay Rule
+primary,40090,1729,40090,140090,large,30,-97.666,24.546,101.907,1.2,4.0,Distill WriteNow Rule Replay RuleCF WriteTimed
+primary,40091,1729,40091,140091,large,30,105.931,22.835,91.954,1.6,3.2,WriteNow Replay Rule Distill WriteTimed RuleCF
+primary,40092,1729,40092,140092,small,36,56.604,37.341,46.954,1.2,4.0,Replay Distill WriteNow WriteTimed Rule RuleCF
+primary,40093,1729,40093,140093,small,33,32.363,-35.109,84.486,1.6,3.2,Rule WriteTimed RuleCF Replay WriteNow Distill
+primary,40094,1729,40094,140094,large,33,122.731,-6.763,75.764,1.2,4.0,RuleCF Rule Distill Replay WriteNow WriteTimed
+primary,40095,1729,40095,140095,large,36,-137.735,-32.216,95.686,1.6,3.2,Distill Rule Replay WriteTimed RuleCF WriteNow
+primary,40096,1729,40096,140096,small,36,29.324,13.93,58.995,1.2,4.0,WriteTimed Distill Replay Rule RuleCF WriteNow
+primary,40097,1729,40097,140097,small,30,33.362,1.842,73.965,1.6,3.2,WriteTimed WriteNow Distill Replay RuleCF Rule
+primary,40098,1729,40098,140098,large,36,-94.074,-37.908,90.973,1.2,4.0,Rule Distill WriteNow Replay WriteTimed RuleCF
+primary,40099,1729,40099,140099,large,36,-97.325,-17.876,71.385,1.6,3.2,WriteNow WriteTimed RuleCF Rule Distill Replay
+primary,40100,1729,40100,140100,small,33,-32.43,-33.195,81.011,1.2,4.0,WriteNow WriteTimed Rule Replay RuleCF Distill
+primary,40101,1729,40101,140101,small,36,21.659,-11.538,49.025,1.6,3.2,RuleCF WriteTimed Rule Replay Distill WriteNow
+primary,40102,1729,40102,140102,large,36,105.464,-11.823,45.625,1.2,4.0,RuleCF WriteNow Distill Rule WriteTimed Replay
+primary,40103,1729,40103,140103,large,30,103.096,27.001,83.06,1.6,3.2,Replay RuleCF Distill WriteNow WriteTimed Rule
+primary,40104,1729,40104,140104,small,30,41.917,-14.497,73.725,1.2,4.0,WriteTimed Replay Rule Distill RuleCF WriteNow
+primary,40105,1729,40105,140105,small,33,20.891,-16.698,84.721,1.6,3.2,Replay WriteNow Distill Rule WriteTimed RuleCF
+primary,40106,1729,40106,140106,large,36,99.659,-15.158,95.016,1.2,4.0,RuleCF Distill WriteTimed WriteNow Rule Replay
+primary,40107,1729,40107,140107,large,30,98.254,-11.537,100.312,1.6,3.2,Rule WriteNow RuleCF Replay WriteTimed Distill
+primary,40108,1729,40108,140108,small,30,24.583,-16.391,59.26,1.2,4.0,RuleCF Replay Rule WriteNow Distill WriteTimed
+primary,40109,1729,40109,140109,small,33,20.668,3.848,97.824,1.6,3.2,RuleCF Replay Rule WriteNow Distill WriteTimed
+primary,40110,1729,40110,140110,large,36,103.783,-19.654,102.941,1.2,4.0,Rule RuleCF WriteNow Replay WriteTimed Distill
+primary,40111,1729,40111,140111,large,33,120.032,-2.23,106.854,1.6,3.2,Replay WriteTimed RuleCF WriteNow Rule Distill
+primary,40112,1729,40112,140112,small,33,-29.475,20.288,59.641,1.2,4.0,Replay RuleCF Distill WriteTimed WriteNow Rule
+primary,40113,1729,40113,140113,small,36,54.38,-34.131,60.953,1.6,3.2,WriteNow Replay WriteTimed RuleCF Distill Rule
+primary,40114,1729,40114,140114,large,33,-86.417,-1.463,68.584,1.2,4.0,Rule Distill WriteNow Replay WriteTimed RuleCF
+primary,40115,1729,40115,140115,large,36,-81.991,19.166,71.053,1.6,3.2,RuleCF WriteTimed Rule Replay Distill WriteNow
+primary,40116,1729,40116,140116,small,30,-55.267,-19.969,96.795,1.2,4.0,Rule RuleCF WriteNow Replay Distill WriteTimed
+primary,40117,1729,40117,140117,small,30,51.124,-16.016,96.43,1.6,3.2,RuleCF WriteTimed Rule Distill WriteNow Replay
+primary,40118,1729,40118,140118,large,30,-101.827,-37.71,75.891,1.2,4.0,Replay Distill WriteNow Rule WriteTimed RuleCF
+primary,40119,1729,40119,140119,large,33,-86.43,-20.26,66.787,1.6,3.2,RuleCF WriteTimed Distill Rule Replay WriteNow
+primary,40120,1729,40120,140120,small,33,33.64,14.714,81.879,1.2,4.0,WriteNow RuleCF Rule Replay Distill WriteTimed
+primary,40121,1729,40121,140121,small,30,41.364,-20.423,48.497,1.6,3.2,WriteTimed RuleCF Rule Distill Replay WriteNow
+primary,40122,1729,40122,140122,large,33,-102.979,1.35,89.731,1.2,4.0,Distill WriteTimed RuleCF Replay WriteNow Rule
+primary,40123,1729,40123,140123,large,36,123.045,21.029,49.452,1.6,3.2,Replay RuleCF WriteTimed Rule Distill WriteNow
+primary,40124,1729,40124,140124,small,33,46.909,-1.81,60.413,1.2,4.0,WriteTimed WriteNow RuleCF Distill Replay Rule
+primary,40125,1729,40125,140125,small,30,35.661,33.897,89.149,1.6,3.2,RuleCF WriteNow Replay WriteTimed Rule Distill
+primary,40126,1729,40126,140126,large,30,-81.12,5.501,64.265,1.2,4.0,WriteNow RuleCF Rule WriteTimed Replay Distill
+primary,40127,1729,40127,140127,large,30,-145.607,-29.06,69.991,1.6,3.2,WriteTimed Rule RuleCF WriteNow Replay Distill
+primary,40128,1729,40128,140128,small,30,42.042,20.904,102.853,1.2,4.0,Replay Rule Distill WriteTimed RuleCF WriteNow
+primary,40129,1729,40129,140129,small,36,-25.942,8.308,71.074,1.6,3.2,Replay Rule RuleCF WriteNow Distill WriteTimed
+primary,40130,1729,40130,140130,large,33,135.655,21.938,90.587,1.2,4.0,Replay Distill WriteTimed Rule RuleCF WriteNow
+primary,40131,1729,40131,140131,large,33,-149.757,-27.207,60.561,1.6,3.2,Distill RuleCF Replay WriteTimed Rule WriteNow
+primary,40132,1729,40132,140132,small,30,56.643,-22.754,59.151,1.2,4.0,Rule Distill Replay WriteNow RuleCF WriteTimed
+primary,40133,1729,40133,140133,small,33,-53.718,-19.261,50.682,1.6,3.2,WriteNow Distill RuleCF WriteTimed Rule Replay
+primary,40134,1729,40134,140134,large,36,142.672,13.792,63.357,1.2,4.0,WriteNow Rule Replay RuleCF Distill WriteTimed
+primary,40135,1729,40135,140135,large,33,117.099,14.855,73.375,1.6,3.2,WriteTimed Rule RuleCF Distill Replay WriteNow
+primary,40136,1729,40136,140136,small,33,-43.06,22.41,54.874,1.2,4.0,Rule Distill WriteTimed RuleCF Replay WriteNow
+primary,40137,1729,40137,140137,small,36,59.712,-31.61,70.077,1.6,3.2,Distill Rule RuleCF Replay WriteNow WriteTimed
+primary,40138,1729,40138,140138,large,36,146.388,36.31,81.272,1.2,4.0,Rule Distill RuleCF WriteTimed WriteNow Replay
+primary,40139,1729,40139,140139,large,36,-135.176,-6.914,92.42,1.6,3.2,WriteTimed RuleCF Rule Replay WriteNow Distill
+primary,40140,1729,40140,140140,small,30,41.243,20.099,51.423,1.2,4.0,WriteTimed Rule RuleCF Replay WriteNow Distill
+primary,40141,1729,40141,140141,small,36,23.162,12.932,60.463,1.6,3.2,Rule WriteNow WriteTimed Replay RuleCF Distill
+primary,40142,1729,40142,140142,large,33,-111.166,-15.911,77.132,1.2,4.0,Distill Rule Replay RuleCF WriteTimed WriteNow
+primary,40143,1729,40143,140143,large,30,96.448,-6.524,72.906,1.6,3.2,Rule Replay WriteTimed RuleCF Distill WriteNow
+primary,40144,1729,40144,140144,small,33,-54.283,35.801,98.51,1.2,4.0,Rule WriteNow WriteTimed Distill RuleCF Replay
+primary,40145,1729,40145,140145,small,33,-21.223,36.386,52.184,1.6,3.2,Rule Replay WriteTimed WriteNow RuleCF Distill
+primary,40146,1729,40146,140146,large,33,-96.566,39.418,106.038,1.2,4.0,WriteNow Rule RuleCF Replay WriteTimed Distill
+primary,40147,1729,40147,140147,large,36,88.904,-18.915,104.911,1.6,3.2,Replay RuleCF Distill Rule WriteTimed WriteNow
+primary,40148,1729,40148,140148,small,33,42.138,-19.442,91.116,1.2,4.0,Replay Rule RuleCF Distill WriteTimed WriteNow
+primary,40149,1729,40149,140149,small,36,-29.853,-37.796,80.347,1.6,3.2,Rule Distill WriteTimed RuleCF Replay WriteNow
+primary,40150,1729,40150,140150,large,36,-115.972,-36.393,57.15,1.2,4.0,Replay Rule RuleCF WriteTimed Distill WriteNow
+primary,40151,1729,40151,140151,large,36,124.029,11.143,65.085,1.6,3.2,WriteTimed Rule RuleCF Replay Distill WriteNow
+primary,40152,1729,40152,140152,small,30,30.706,12.356,92.951,1.2,4.0,RuleCF WriteNow WriteTimed Distill Replay Rule
+primary,40153,1729,40153,140153,small,36,31.543,-5.515,49.731,1.6,3.2,WriteNow RuleCF Rule Distill WriteTimed Replay
+primary,40154,1729,40154,140154,large,36,125.59,18.652,47.746,1.2,4.0,Replay Distill WriteTimed Rule RuleCF WriteNow
+primary,40155,1729,40155,140155,large,33,-105.124,-38.1,87.597,1.6,3.2,Rule Distill WriteTimed RuleCF Replay WriteNow
+primary,40156,1729,40156,140156,small,30,-40.431,8.59,71.352,1.2,4.0,Distill Rule Replay WriteNow WriteTimed RuleCF
+primary,40157,1729,40157,140157,small,36,38.558,-26.97,87.252,1.6,3.2,Rule Distill RuleCF WriteTimed WriteNow Replay
+primary,40158,1729,40158,140158,large,30,93.306,2.448,49.014,1.2,4.0,WriteNow Replay Distill RuleCF WriteTimed Rule
+primary,40159,1729,40159,140159,large,36,-113.722,-25.403,65.027,1.6,3.2,Rule Distill WriteNow RuleCF Replay WriteTimed
+primary,40160,1729,40160,140160,small,33,30.432,-38.044,94.329,1.2,4.0,Replay WriteTimed Distill RuleCF Rule WriteNow
+primary,40161,1729,40161,140161,small,36,-39.501,17.401,104.095,1.6,3.2,RuleCF Distill WriteTimed WriteNow Rule Replay
+primary,40162,1729,40162,140162,large,30,-96.082,-24.738,81.619,1.2,4.0,RuleCF WriteTimed WriteNow Rule Distill Replay
+primary,40163,1729,40163,140163,large,36,-142.878,-33.915,51.695,1.6,3.2,Distill WriteNow Replay Rule WriteTimed RuleCF
+primary,40164,1729,40164,140164,small,36,-37.282,-29.408,54.474,1.2,4.0,WriteTimed RuleCF Rule WriteNow Replay Distill
+primary,40165,1729,40165,140165,small,33,57.526,-17.227,72.207,1.6,3.2,WriteNow WriteTimed Distill Replay Rule RuleCF
+primary,40166,1729,40166,140166,large,33,-126.255,-16.126,105.002,1.2,4.0,Replay RuleCF WriteNow Rule WriteTimed Distill
+primary,40167,1729,40167,140167,large,33,-105.518,-1.013,98.545,1.6,3.2,Rule WriteTimed WriteNow Replay Distill RuleCF
+primary,40168,1729,40168,140168,small,33,-47.085,-14.811,94.945,1.2,4.0,WriteNow Distill Rule RuleCF WriteTimed Replay
+primary,40169,1729,40169,140169,small,33,51.869,-34.732,55.672,1.6,3.2,Rule RuleCF Replay WriteTimed WriteNow Distill
+primary,40170,1729,40170,140170,large,36,-147.648,-25.633,54.141,1.2,4.0,WriteNow Replay RuleCF WriteTimed Rule Distill
+primary,40171,1729,40171,140171,large,33,-110.68,5.508,61.951,1.6,3.2,Rule Replay WriteNow RuleCF WriteTimed Distill
+primary,40172,1729,40172,140172,small,33,-58.01,6.448,69.867,1.2,4.0,Replay WriteTimed RuleCF Distill Rule WriteNow
+primary,40173,1729,40173,140173,small,33,-36.173,-29.399,63.87,1.6,3.2,Rule WriteTimed Replay Distill WriteNow RuleCF
+primary,40174,1729,40174,140174,large,36,102.716,-24.274,52.927,1.2,4.0,WriteTimed Replay WriteNow Rule Distill RuleCF
+primary,40175,1729,40175,140175,large,30,-95.896,32.419,45.678,1.6,3.2,WriteNow WriteTimed RuleCF Replay Distill Rule
+primary,40176,1729,40176,140176,small,33,-29.448,-23.117,60.472,1.2,4.0,Replay WriteTimed WriteNow Rule Distill RuleCF
+primary,40177,1729,40177,140177,small,36,23.649,-12.521,96.7,1.6,3.2,RuleCF WriteNow WriteTimed Replay Rule Distill
+primary,40178,1729,40178,140178,large,30,125.658,-37.232,55.263,1.2,4.0,WriteNow WriteTimed Replay Distill RuleCF Rule
+primary,40179,1729,40179,140179,large,36,-92.183,31.505,88.892,1.6,3.2,Replay WriteTimed RuleCF Rule Distill WriteNow
+primary,40180,1729,40180,140180,small,30,-23.728,-35.451,94.947,1.2,4.0,WriteTimed Distill WriteNow Replay Rule RuleCF
+primary,40181,1729,40181,140181,small,30,44.963,-28.126,91.762,1.6,3.2,Rule RuleCF Distill WriteNow Replay WriteTimed
+primary,40182,1729,40182,140182,large,33,110.505,19.623,46.096,1.2,4.0,WriteNow Distill RuleCF Replay WriteTimed Rule
+primary,40183,1729,40183,140183,large,36,132.19,-19.254,46.94,1.6,3.2,Replay WriteNow WriteTimed RuleCF Distill Rule
+primary,40184,1729,40184,140184,small,33,35.393,-3.828,107.361,1.2,4.0,Rule RuleCF Replay Distill WriteNow WriteTimed
+primary,40185,1729,40185,140185,small,30,36.72,-36.29,74.622,1.6,3.2,Distill Replay WriteTimed RuleCF WriteNow Rule
+primary,40186,1729,40186,140186,large,30,98.108,24.499,88.981,1.2,4.0,WriteTimed WriteNow RuleCF Distill Rule Replay
+primary,40187,1729,40187,140187,large,36,81.465,-27.769,107.089,1.6,3.2,WriteNow Replay Rule WriteTimed RuleCF Distill
+primary,40188,1729,40188,140188,small,33,-40.596,27.821,82.294,1.2,4.0,Rule Replay WriteNow Distill WriteTimed RuleCF
+primary,40189,1729,40189,140189,small,33,-45.406,-16.091,45.865,1.6,3.2,Distill Rule RuleCF WriteTimed WriteNow Replay
+primary,40190,1729,40190,140190,large,30,140.574,-36.205,45.757,1.2,4.0,WriteTimed RuleCF Rule Distill WriteNow Replay
+primary,40191,1729,40191,140191,large,36,110.751,14.02,46.095,1.6,3.2,WriteNow Replay RuleCF Rule Distill WriteTimed
+transfer,50000,60000,50000,150000,small,33,-38.376,-6.887,97.834,1.2,4.0,Distill Rule Replay WriteTimed WriteNow RuleCF
+transfer,50001,60001,50001,150001,small,36,-37.675,25.044,49.186,1.6,3.2,WriteNow Replay Distill Rule WriteTimed RuleCF
+transfer,50002,60002,50002,150002,large,36,-149.482,4.166,94.719,1.2,4.0,RuleCF WriteNow Rule Replay WriteTimed Distill
+transfer,50003,60003,50003,150003,large,33,133.364,30.105,96.335,1.6,3.2,WriteTimed Rule Replay Distill WriteNow RuleCF
+transfer,50004,60004,50004,150004,small,30,-51.887,12.097,74.967,1.2,4.0,Replay WriteTimed Rule Distill WriteNow RuleCF
+transfer,50005,60005,50005,150005,small,36,45.925,5.583,80.826,1.6,3.2,WriteTimed RuleCF Rule Distill Replay WriteNow
+transfer,50006,60006,50006,150006,large,30,125.836,38.652,80.214,1.2,4.0,WriteTimed RuleCF WriteNow Rule Distill Replay
+transfer,50007,60007,50007,150007,large,36,-108.656,-36.054,72.77,1.6,3.2,WriteTimed Distill Replay Rule RuleCF WriteNow
+transfer,50008,60008,50008,150008,small,30,-48.314,26.938,47.697,1.2,4.0,WriteTimed RuleCF Replay Rule WriteNow Distill
+transfer,50009,60009,50009,150009,small,36,-37.687,28.245,80.398,1.6,3.2,Replay WriteTimed WriteNow Distill Rule RuleCF
+transfer,50010,60010,50010,150010,large,36,81.881,21.625,108.066,1.2,4.0,WriteNow Replay WriteTimed Rule Distill RuleCF
+transfer,50011,60011,50011,150011,large,30,124.617,-27.767,45.946,1.6,3.2,Replay Rule RuleCF WriteNow Distill WriteTimed
+transfer,50012,60012,50012,150012,small,33,-40.821,-1.381,80.865,1.2,4.0,Distill WriteTimed RuleCF WriteNow Replay Rule
+transfer,50013,60013,50013,150013,small,30,-38.484,28.322,76.608,1.6,3.2,Distill WriteTimed Replay Rule RuleCF WriteNow
+transfer,50014,60014,50014,150014,large,30,-122.314,-20.449,97.353,1.2,4.0,Distill Rule WriteTimed WriteNow Replay RuleCF
+transfer,50015,60015,50015,150015,large,33,90.538,18.569,91.567,1.6,3.2,WriteTimed WriteNow Rule RuleCF Distill Replay
+transfer,50016,60016,50016,150016,small,36,-23.763,-38.47,107.138,1.2,4.0,RuleCF Replay WriteNow Rule Distill WriteTimed
+transfer,50017,60017,50017,150017,small,36,59.34,-33.746,75.384,1.6,3.2,RuleCF Rule Distill Replay WriteNow WriteTimed
+transfer,50018,60018,50018,150018,large,33,138.121,-6.46,60.466,1.2,4.0,Rule WriteTimed RuleCF Replay Distill WriteNow
+transfer,50019,60019,50019,150019,large,36,83.275,15.972,99.504,1.6,3.2,RuleCF Rule Distill Replay WriteTimed WriteNow
+transfer,50020,60020,50020,150020,small,33,-53.912,28.464,103.433,1.2,4.0,WriteNow RuleCF Replay WriteTimed Distill Rule
+transfer,50021,60021,50021,150021,small,33,36.337,11.975,90.055,1.6,3.2,WriteNow Rule WriteTimed Replay RuleCF Distill
+transfer,50022,60022,50022,150022,large,36,149.642,-0.711,107.21,1.2,4.0,WriteNow Distill Rule WriteTimed RuleCF Replay
+transfer,50023,60023,50023,150023,large,30,108.226,-17.094,50.276,1.6,3.2,Rule Distill RuleCF WriteNow WriteTimed Replay
+transfer,50024,60024,50024,150024,small,36,53.123,30.082,106.403,1.2,4.0,WriteTimed Distill Rule Replay RuleCF WriteNow
+transfer,50025,60025,50025,150025,small,36,-50.946,19.253,99.964,1.6,3.2,Distill WriteTimed Replay WriteNow Rule RuleCF
+transfer,50026,60026,50026,150026,large,30,98.795,-18.961,45.329,1.2,4.0,WriteNow Distill WriteTimed Replay RuleCF Rule
+transfer,50027,60027,50027,150027,large,30,-135.574,12.204,109.182,1.6,3.2,Replay WriteNow RuleCF Distill Rule WriteTimed
+transfer,50028,60028,50028,150028,small,33,55.074,-11.56,69.189,1.2,4.0,Rule RuleCF Distill WriteNow Replay WriteTimed
+transfer,50029,60029,50029,150029,small,30,-43.653,30.458,89.08,1.6,3.2,WriteTimed Rule RuleCF Replay Distill WriteNow
+transfer,50030,60030,50030,150030,large,33,-90.235,-15.484,72.448,1.2,4.0,RuleCF WriteTimed Replay Rule WriteNow Distill
+transfer,50031,60031,50031,150031,large,36,-99.881,-2.816,89.525,1.6,3.2,WriteTimed Rule Distill Replay RuleCF WriteNow
